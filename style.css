@@ -1,8 +1,16 @@
 :root {
-  --ink: #0d0d0d;
-  --paper: #eaf6ee;
-  --accent: #14532d;
-  --rule: #a9d1b8;
+  --ink: #1f2328;
+  --muted: #57595c;
+  --page: #f6f4ef;
+  --panel: #fff;
+  --hair: #e2ded5;
+  --tint: #efece5;
+  --night: #121a14;
+  --night-2: #1d2b20;
+  --accent: #2e6b3e;
+  --accent-2: #f1c27d;
+  --link: #1a5c1a;
+  --rule: #e2ded5;
   --max-width: 760px;
 }
 
@@ -12,21 +20,25 @@
 
 body {
   margin: 0;
-  background-color: #091410;
-  background-image:
-    repeating-linear-gradient(90deg, rgba(234, 246, 238, 0.05) 0 1px, transparent 1px 34px),
-    repeating-linear-gradient(0deg, rgba(234, 246, 238, 0.05) 0 1px, transparent 1px 34px),
-    repeating-linear-gradient(55deg, rgba(20, 83, 45, 0.45) 0 2px, transparent 2px 46px),
-    repeating-linear-gradient(-55deg, rgba(20, 83, 45, 0.45) 0 2px, transparent 2px 46px);
+  background: var(--page);
   color: var(--ink);
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.6;
 }
 
+a {
+  color: var(--link);
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
 .topbar {
-  background: var(--accent);
+  background: var(--night);
   color: #fff;
   padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .topbar-row {
@@ -40,9 +52,9 @@ body {
 }
 
 .topbar-title {
-  font-family: -apple-system, system-ui, sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 1.05rem;
   margin: 0;
   display: flex;
   align-items: center;
@@ -58,24 +70,23 @@ body {
 }
 
 .tabstrip {
-  background: var(--paper);
-  border-bottom: 1px solid var(--rule);
+  background: var(--night);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .hero {
-  background: var(--paper);
-  padding: 1.25rem 1rem 0;
-  border-bottom: 3px solid var(--accent);
+  background: var(--night);
+  padding: 1.25rem 1rem 1.5rem;
 }
 
 .hero-tagline {
   max-width: var(--max-width);
-  margin: 0 auto 1rem;
+  margin: 0 auto;
   font-family: -apple-system, system-ui, sans-serif;
   font-size: 0.78rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: #555;
+  color: #cdd6c9;
 }
 
 .tabs {
@@ -87,22 +98,20 @@ body {
 
 .tabs a {
   font-family: -apple-system, system-ui, sans-serif;
-  color: var(--ink);
+  color: #fff;
   text-decoration: none;
   font-weight: 600;
   display: inline-block;
   padding: 0.7rem 1rem;
-  border-bottom: 2px solid transparent;
-  margin-bottom: -1px;
+  border-radius: 4px;
 }
 
 .tabs a:hover {
-  color: var(--accent);
+  background: rgba(255, 255, 255, 0.12);
 }
 
 .tabs a[aria-current="page"] {
-  color: var(--accent);
-  border-bottom-color: var(--accent);
+  background: rgba(255, 255, 255, 0.2);
 }
 
 .chapter-rail {
@@ -119,9 +128,11 @@ body {
     font-family: -apple-system, system-ui, sans-serif;
     font-size: 0.8rem;
     line-height: 1.3;
-    background: var(--paper);
-    border-radius: 6px;
-    padding: 0.75rem 0.75rem 0.75rem 0.5rem;
+    background: var(--panel);
+    border: 1px solid var(--hair);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 6px 6px 0;
+    padding: 0.75rem 0.75rem 0.75rem 0.65rem;
   }
 
   .chapter-rail p {
@@ -129,7 +140,7 @@ body {
     text-transform: uppercase;
     letter-spacing: 0.04em;
     font-size: 0.7rem;
-    color: #555;
+    color: var(--muted);
     margin: 0 0 0.5rem;
   }
 
@@ -166,11 +177,12 @@ main {
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 1.5rem 1rem 3rem;
-  background: var(--paper);
+  background: var(--page);
 }
 
 h2 {
-  border-bottom: 1px solid var(--rule);
+  font-family: Georgia, "Times New Roman", serif;
+  border-bottom: 1px solid var(--hair);
   padding-bottom: 0.4rem;
   clear: both;
 }
@@ -179,6 +191,11 @@ img {
   max-width: 100%;
   height: auto;
   display: block;
+  margin: 0;
+}
+
+p > img,
+main > img {
   margin: 1.5rem 0 0.25rem;
 }
 
@@ -186,23 +203,44 @@ img + em {
   display: block;
   font-family: -apple-system, system-ui, sans-serif;
   font-size: 0.8rem;
-  color: #555;
+  color: var(--muted);
   margin-bottom: 1.5rem;
+}
+
+.fig,
+.story-image {
+  display: block;
+  margin: 1.5rem 0 1.75rem;
+  background: var(--panel);
+  border: 1px solid var(--hair);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.fig img,
+.story-image img {
+  border-radius: 4px;
 }
 
 .story-portrait {
   margin: 0.25rem 0 1rem 1.5rem;
   max-width: 200px;
+  background: var(--panel);
+  border: 1px solid var(--hair);
+  border-radius: 8px;
+  padding: 8px;
 }
 
 .story-portrait img {
   margin: 0;
+  border-radius: 4px;
 }
 
 .story-portrait figcaption {
   font-family: -apple-system, system-ui, sans-serif;
   font-size: 0.8rem;
-  color: #555;
+  color: var(--muted);
+  margin-top: 6px;
 }
 
 .story-portrait p {
@@ -235,7 +273,7 @@ img + em {
   font-family: -apple-system, system-ui, sans-serif;
   margin-top: 2.5rem;
   padding-top: 1rem;
-  border-top: 1px solid var(--rule);
+  border-top: 1px solid var(--hair);
 }
 
 .chapter-nav a {
@@ -253,19 +291,16 @@ img + em {
   font-family: -apple-system, system-ui, sans-serif;
   font-weight: 700;
   text-decoration: none;
-  background: var(--accent);
+  background: var(--night);
   color: #fff;
   padding: 0.75rem 1.25rem;
-  border-radius: 0.25rem;
+  border-radius: 6px;
   display: inline-block;
 }
 
 .read-btn:hover {
+  background: var(--night-2);
   text-decoration: underline;
-}
-
-a {
-  color: var(--accent);
 }
 
 blockquote {
@@ -288,9 +323,10 @@ blockquote.epigraph {
   display: inline-block;
   font-family: -apple-system, system-ui, sans-serif;
   font-weight: 700;
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-style: normal;
-  padding: 0.1rem 0.4rem;
+  letter-spacing: 0.02em;
+  padding: 0.12rem 0.4rem;
   border-radius: 3px;
   color: #fff;
   background: #888;
@@ -305,8 +341,9 @@ blockquote.epigraph {
 .tag-wp { background: #595959; }
 
 fieldset.legend {
-  border: 1px solid var(--rule);
-  border-radius: 6px;
+  background: var(--panel);
+  border: 1px solid var(--hair);
+  border-radius: 8px;
   margin: 1rem 0 2rem;
   padding: 0.75rem 1rem;
 }
@@ -330,7 +367,7 @@ fieldset.legend legend {
 }
 
 .legend-list .n {
-  color: #595959;
+  color: var(--muted);
 }
 
 .legend-row {
@@ -348,9 +385,9 @@ fieldset.legend legend {
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
-  border: 1px solid var(--rule);
+  border: 1px solid var(--hair);
   border-radius: 8px;
-  background: #fff;
+  background: var(--panel);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -368,7 +405,7 @@ fieldset.legend legend {
 .slide-media {
   aspect-ratio: 5 / 3;
   overflow: hidden;
-  background: var(--ink);
+  background: var(--night);
 }
 
 .slide-media img {
@@ -383,7 +420,7 @@ fieldset.legend legend {
 .slide-caption-media {
   font-family: -apple-system, system-ui, sans-serif;
   font-size: 0.85rem;
-  color: #555;
+  color: var(--muted);
   margin: 0.4rem 1rem 0;
 }
 
@@ -392,7 +429,7 @@ fieldset.legend legend {
 }
 
 .slide-heading {
-  font-family: -apple-system, system-ui, sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-weight: 700;
   margin: 0 0 0.75rem;
 }
@@ -411,7 +448,7 @@ fieldset.legend legend {
   font-size: 0.85rem;
   margin: 0.75rem 0 0;
   padding-top: 0.75rem;
-  border-top: 1px solid var(--rule);
+  border-top: 1px solid var(--hair);
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
@@ -419,7 +456,7 @@ fieldset.legend legend {
 }
 
 .slide-position {
-  color: #555;
+  color: var(--muted);
 }
 
 .portrait-grid {
@@ -428,7 +465,7 @@ fieldset.legend legend {
   grid-template-columns: repeat(3, 1fr);
   grid-template-rows: repeat(3, 1fr);
   gap: 2px;
-  background: var(--rule);
+  background: var(--hair);
   width: 100%;
 }
 
@@ -506,24 +543,29 @@ fieldset.legend legend {
   border-collapse: collapse;
   font-family: -apple-system, system-ui, sans-serif;
   font-size: 0.85rem;
+  background: var(--panel);
 }
 
 .sources-table th, .sources-table td {
   text-align: left;
   padding: 0.5rem;
-  border-bottom: 1px solid var(--rule);
+  border-bottom: 1px solid var(--hair);
   vertical-align: top;
 }
 
 footer {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 1rem;
+  padding: 1.25rem 1rem;
   font-family: -apple-system, system-ui, sans-serif;
   font-size: 0.8rem;
-  color: #555;
-  background: var(--paper);
-  border-top: 1px solid var(--rule);
+  color: #dfe7da;
+  background: var(--night);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+footer a {
+  color: #fff;
 }
 
 footer p {
@@ -534,7 +576,7 @@ footer p {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: var(--ink);
+  background: var(--night);
   border-radius: 6px;
   padding: 0.4rem;
 }
