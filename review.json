@@ -1,6 +1,23 @@
 {
   "reviewer": "Claude (claude-sonnet-5-6) via the explorer-checks skill",
-  "resolutions": {},
+  "resolutions": {
+    "A-fbff10": {
+      "verdict": "cleared",
+      "reason": "index.html .fig figcaption text (--muted #57595c) against the opaque .fig panel background (--panel #fff) from the restyle. 7.03:1, above AA 4.5:1. axe's 'incomplete' trigger is float/figure box-model overlap detection, not a real transparency ambiguity."
+    },
+    "A-83beea": {
+      "verdict": "cleared",
+      "reason": "chapter-2.html .story-portrait figcaption (--muted #57595c) on the portrait's own opaque card background (--panel #fff). 7.03:1, above AA. Same float-overlap detection as A-fbff10 (.story-portrait is float:right), not an actual contrast failure."
+    },
+    "A-8e2348": {
+      "verdict": "cleared",
+      "reason": "chapter-3.html: same .story-portrait figcaption case as A-83beea (Doudna portrait). 7.03:1, above AA. Cleared for the same reason."
+    },
+    "A-08d98e": {
+      "verdict": "cleared",
+      "reason": "story-print.html: same figcaption-on-opaque-panel case; print layout has no float but inherits the same component class so axe still flags it. 7.03:1, above AA. Cleared for the same reason."
+    }
+  },
   "findings": [],
   "manual": {
     "security": [
