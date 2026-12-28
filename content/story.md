@@ -176,9 +176,10 @@ skulls and a full articulated skeleton, four decades before Franklin would
 sit at her own lab bench
 ([IA: *Frankenstein*, 1910 film, dir. J. Searle Dawley](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103)).
 
-![A frame from Edison Studios' 1910 Frankenstein, showing Victor's laboratory: anatomical charts, skulls and a skeleton model around his writing desk](../img/edison-1910-laboratory.jpg)
-*Edison Studios, Victor Frankenstein's laboratory, 1910. Public domain (never
-copyright-renewed), via [the Internet Archive](https://archive.org/details/frankestein-1910-j.-searle-dawley_202103).*
+![PLACEHOLDER — Universal's 1931 Frankenstein, the "It's alive" lab scene, to be swapped for the real still on or after January 1, 2027](../img/placeholder-universal-1931-lab.jpg)
+*PLACEHOLDER: Universal, Frankenstein, 1931 — the "It's alive" lab scene.
+Not yet public domain; real still to be substituted here on or after
+January 1, 2027.*
 
 ## Rosalind Franklin, photographer of DNA
 
