@@ -50,7 +50,10 @@ character Mrs. B. tells her pupils, "of chemistry being able to imitate the
 proximate principles of organised bodies"
 ([IA: Marcet, *Conversations on Chemistry*, vol. 1](https://archive.org/details/conversationson01marcgoog)).
 Her best-known reader, Michael Faraday, called her book the thing that first
-drew him to chemistry.
+drew him to chemistry. More recent scholarship has gone back to Marcet's
+own place in the scientific discourse of her period, alongside Erasmus
+Darwin, Thomas Beddoes and Maria Edgeworth
+([ETD: Kapler, "Gendering Scientific Discourse from 1790-1830," Marquette University, 2016](https://epublications.marquette.edu/dissertations_mu/652)).
 
 <figure class="story-portrait" markdown="1">
 <img src="../img/jane-marcet.jpg" alt="An 1832 printing of Jane Marcet's engraved portrait">
@@ -81,7 +84,11 @@ In her own words, writing to the Society in her brother's absence: "I found
 an object very much resembling in colour and brightness the 27th nebula of
 the Connoissance des Temps... I suspected it to be a comet." She went on to
 discover eight comets in total and to catalog nebulae and star clusters
-across a long working life.
+across a long working life. Later scholarship on the Herschel family has
+traced how differently that access was granted: one doctoral study
+contrasts Caroline Herschel's scientific education with her brother
+William's, inside the same household
+([ETD: Winterburn, "The Herschels: A Scientific Family in Training," Imperial College London, 2011](http://hdl.handle.net/10044/1/95475)).
 
 <figure class="story-portrait" markdown="1">
 <img src="../img/caroline-herschel.jpg" alt="An 1829 oil portrait of Caroline Herschel">
@@ -106,7 +113,11 @@ confiscated textbook, reading by candlelight until, as she recalled it,
 "an order was given to take away my candle as soon as I was in bed. I
 had, however, already gone through the first six books of Euclid, and now
 I was thrown on my memory" — and kept going anyway, working out
-propositions in her head in the dark.
+propositions in her head in the dark. A 2025 dissertation on the visual
+language of British astronomy writing discusses Somerville's *On the
+Connexion of the Physical Sciences* alongside two of her later successors,
+Agnes Clerke and Annie Maunder
+([ETD: Hernández Olivares, "Letras, astros y fotografía," University of Valencia, 2025](https://hdl.handle.net/10550/126412)).
 
 <figure class="story-portrait" markdown="1">
 <img src="../img/mary-somerville.jpg" alt="An 1844 portrait of Mary Somerville">
@@ -187,6 +198,9 @@ had known her, to put Franklin's actual contribution back on the record
 Franklin's own sense of her work, in her own words from a 1940 letter to her
 father: "Science and everyday life cannot and should not be separated"
 ([EXT: National Library of Medicine, "Profiles in Science: The Rosalind Franklin Papers"](https://profiles.nlm.nih.gov/spotlight/kr/feature/biographical)).
+A 2022 thesis takes her case as the example through which to examine women
+in science more broadly
+([ETD: Busquets i Vidal, "Women and Science: The Example of Rosalind Franklin," University of Barcelona, 2022](https://hdl.handle.net/2445/196263)).
 
 <figure class="story-portrait" markdown="1">
 <img src="../img/rosalind-franklin.jpg" alt="A photograph of Rosalind Franklin">
@@ -221,6 +235,10 @@ Her own 1983 Nobel lecture ends on the limits of even her own discovery:
 such restructuring. We know nothing, however, about how the cell senses
 danger and instigates responses to it that often are truly remarkable"
 ([EXT: McClintock, "The Significance of Responses of the Genome to Challenge," Nobel lecture, 1983](https://www.nobelprize.org/prizes/medicine/1983/mcclintock/lecture/)).
+A 1996 dissertation traces exactly how that skepticism turned into
+acceptance, reading McClintock's own writing against how transposition
+came to be canonized in the genetics literature
+([ETD: Dill, "Barbara McClintock's Socio-Epistemic Discourse and the Canonization of Transposition in the Genetics' Literature," 1996](https://scholarworks.lib.csusb.edu/etd-project/4603)).
 
 <figure class="story-portrait" markdown="1">
 <img src="../img/barbara-mcclintock.jpg" alt="A 1947 photograph of Barbara McClintock in her laboratory">
