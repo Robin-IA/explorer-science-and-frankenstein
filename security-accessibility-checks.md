@@ -1,13 +1,13 @@
 # Security and accessibility checks
 
-**Status: passing.** All three checks passed on 2026-12-27 at commit `11287aad99`. Nothing is open. Advisory items below are optional.
+**Status: passing.** All three checks passed on 2026-12-27 at commit `476af6b29a`. Nothing is open. Advisory items below are optional.
 
 > The checkout had uncommitted changes when this ran, so it describes a working tree, not a commit.
 
 | | |
 |---|---|
 | Explorer | https://github.com/Robin-IA/explorer-science-and-frankenstein |
-| Commit | `11287aad99` on `issue5-more-etds` |
+| Commit | `476af6b29a` on `smaller-stills-bigger-portraits` |
 | Date | 2026-12-27 |
 | Pages checked | `index.html`, `chapter-1.html`, `chapter-2.html`, `chapter-3.html`, `chapter-4.html`, `about.html`, `sources.html`, `timeline.html`, `media.html`, `read.html`, `story-print.html` |
 | Served from | http://127.0.0.1:8951/ |
@@ -28,7 +28,7 @@
 
 ## Standards met
 
-Checked December 27, 2026 at commit `11287aad99`, on the pages listed above:
+Checked December 27, 2026 at commit `476af6b29a`, on the pages listed above:
 
 - **WCAG 2.2 Level AA**: every Level A and AA success criterion, by automated tests and a manual review of each criterion (checklists under each check below).
 - **WCAG 2.1 Level AA** and **WCAG 2.0 Level AA**, which WCAG 2.2 includes. 4.1.1 Parsing, dropped from 2.2 but still in 2.0 and 2.1, is covered by the code validity check (no HTML parse errors, no duplicate ids).
@@ -128,13 +128,11 @@ No open items.
 
 </details>
 
-<details><summary>Cleared on review (4)</summary>
+<details><summary>Cleared on review (2)</summary>
 
 | Id | Item | Where | Why cleared |
 |---|---|---|---|
 | `A-fbff10` | Elements must meet minimum color contrast ratio thresholds | `/index.html color-contrast` | index.html .fig figcaption text (--muted #57595c) against the opaque .fig panel background (--panel #fff) from the restyle. 7.03:1, above AA 4.5:1. axe's 'incomplete' trigger is float/figure box-model overlap detection, not a real transparency ambiguity. |
-| `A-83beea` | Elements must meet minimum color contrast ratio thresholds | `/chapter-2.html color-contrast` | chapter-2.html .story-portrait figcaption (--muted #57595c) on the portrait's own opaque card background (--panel #fff). 7.03:1, above AA. Same float-overlap detection as A-fbff10 (.story-portrait is float:right), not an actual contrast failure. |
-| `A-8e2348` | Elements must meet minimum color contrast ratio thresholds | `/chapter-3.html color-contrast` | chapter-3.html: same .story-portrait figcaption case as A-83beea (Doudna portrait). 7.03:1, above AA. Cleared for the same reason. |
 | `A-08d98e` | Elements must meet minimum color contrast ratio thresholds | `/story-print.html color-contrast` | story-print.html: same figcaption-on-opaque-panel case; print layout has no float but inherits the same component class so axe still flags it. 7.03:1, above AA. Cleared for the same reason. |
 
 </details>
@@ -170,4 +168,4 @@ Optional. These items never block a pass.
 | `A-824aa7` | accessibility | Document should have one main landmark | `/story-print.html landmark-one-main` |  | Ensure the document has a main landmark See https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI |
 | `A-b56c68` | accessibility | All page content should be contained by landmarks | `/story-print.html region` |  | Ensure all page content is contained by landmarks See https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI |
 
-<!-- explorer-checks:state {"passing": true, "date": "2026-12-27", "commit": "11287aad991b75ff2e724d0b3e8841b5bed032fc", "open": [], "titles": {}} -->
+<!-- explorer-checks:state {"passing": true, "date": "2026-12-27", "commit": "476af6b29a968c68813eeaa9826ab35d9691aed9", "open": [], "titles": {}} -->
