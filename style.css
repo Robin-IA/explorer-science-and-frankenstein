@@ -539,6 +539,22 @@ fieldset.legend legend {
   padding: 0.2rem 0.25rem;
 }
 
+.portrait-link-grid figure a {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.portrait-link-grid figure a:focus-visible {
+  outline: 3px solid var(--accent-2);
+  outline-offset: -3px;
+}
+
+.portrait-link-grid figcaption {
+  text-decoration: underline;
+}
+
 .sources-table {
   width: 100%;
   border-collapse: collapse;

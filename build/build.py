@@ -311,6 +311,42 @@ def build_portrait_grid():
     return f'<div class="portrait-grid">\n{figs}\n</div>'
 
 
+# Where each woman is discussed, so a home-page tile can jump straight there.
+# A destination with no anchor (Charpentier: pictured but not discussed by
+# name) links to the chapter page itself.
+PORTRAIT_LINKS = {
+    "Jane Marcet": "chapter-1.html#jane-marcet-explaining-the-same-chemistry",
+    "Caroline Herschel": "chapter-1.html#caroline-herschel-scientific-research-published-under-her-own-name",
+    "Mary Somerville": "chapter-1.html#mary-somerville-scientific-research-in-the-decade-after-frankenstein",
+    "Rosalind Franklin": "chapter-2.html#rosalind-franklin-photographer-of-dna",
+    "Barbara McClintock": "chapter-2.html#barbara-mcclintock-the-structure-that-moves",
+    "Emmanuelle Charpentier": "chapter-3.html",
+    "Jennifer Doudna": "chapter-3.html#jennifer-doudna-testifying-on-heritable-edits",
+    "Joy Buolamwini": "chapter-4.html#joy-buolamwini-naming-who-the-tool-fails",
+    "Timnit Gebru": "chapter-4.html#timnit-gebru-on-risk-in-technology",
+}
+
+
+def build_home_portrait_grid():
+    """A clickable, keyboard-operable grid of the women featured in the
+    piece: every tile is a real link (focusable, operable with Enter/Space,
+    with a visible focus ring), so nothing here depends on a pointer."""
+    figs = []
+    for src, alt, name, crop in PORTRAIT_GRID:
+        href = PORTRAIT_LINKS[name]
+        # alt="": the image is decorative here, since the figcaption already
+        # names her and gives the link its accessible name.
+        figs.append(
+            f'<figure class="{crop}"><a href="{href}"><img alt="" src="{src}" />'
+            f'<figcaption>{name}</figcaption></a></figure>'
+        )
+    figs_html = "\n".join(figs)
+    return (
+        '<nav class="portrait-grid portrait-link-grid" aria-label="Jump to a featured woman\'s section">\n'
+        f"{figs_html}\n</nav>"
+    )
+
+
 def build_home_slideshow(chapters):
     """A no-JS, CSS-scroll-snap carousel: one slide per chapter, each linking
     to it. Chapter 3's slide is the grid of featured women. Every slide
@@ -381,7 +417,7 @@ def main():
     chapters = split_chapters(story_md)
     CHAPTER_INFO = [(c["num"], c["title"]) for c in chapters]
 
-    md = markdown.Markdown(extensions=["extra"])
+    md = markdown.Markdown(extensions=["extra", "toc"])
 
     # Chapter pages
     for ch in chapters:
@@ -424,6 +460,9 @@ of experimentation and discovery, against one of the questions that Mary
 Shelley's <em>Frankenstein</em> asks throughout — who answers for
 unchecked creation?</p>
 {slideshow}
+<h2>Meet the women</h2>
+<p>Click a portrait to jump straight to her section.</p>
+{build_home_portrait_grid()}
 <ol class="chapter-list">
 {items}
 </ol>
